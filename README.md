@@ -9,7 +9,7 @@ applied research.
 
 🎯 **Open to new-grad / early-career roles** — ML engineering · inference / model serving · software engineering
 
-📍 Binghamton, NY · 📫 dkankanala@binghamton.edu · 🔗 [LinkedIn](https://linkedin.com/in/dhanush-kankanala)
+📍 Raleigh,NC · 📫 dkankanala@binghamton.edu · 🔗 [LinkedIn](https://linkedin.com/in/dhanush-kankanala)
 
 ---
 
