@@ -28,7 +28,7 @@ A Next.js web app and an Expo (React Native) app on one shared data layer and on
 Row-level security on every table, an optional Stripe Identity check, and 74 database security checks in CI.
 `TypeScript` · `Next.js` · `React Native` · `Supabase` · `PostgreSQL`
 
-### [SmokeTrace: where is the smoke in my air coming from?](https://github.com/dhanush2001/smoketrack) · *UB Hacking 2026*
+### [SmokeTrace: where is the smoke in my air coming from?](https://github.com/dhanush2001/smoketrace) · *UB Hacking 2026*
 Traces a city's air 72 hours backward through real wind data and matches the path to NASA FIRMS satellite fire
 detections, with measured EPA AirNow air quality. 52 offline tests.
 `Python` · `FastAPI` · `TimescaleDB` · `PostGIS` · `Leaflet`
